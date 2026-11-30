@@ -1704,7 +1704,7 @@ provides-extras = ["ldap"]
 
 [[package]]
 name = "odoo-addon-shop-vehicle-catalog"
-version = "18.0.1.1.0"
+version = "18.0.1.2.0"
 source = { editable = "../shop_vehicle_catalog" }
 dependencies = [
     { name = "odoo" },
