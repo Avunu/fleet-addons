@@ -76,3 +76,7 @@ profile = "github:Avunu/odoo-standards-profile/release"
 
 [tool.odoo-nix.icons]
 src-icon = "assets/icons/fleet-addons.png"
+
+[tool.odoo-nix.readme]
+title = "Avunu fleet addons"
+tagline = "US vehicle makes, models and VIN decoding for Odoo Fleet"
