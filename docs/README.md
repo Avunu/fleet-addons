@@ -11,12 +11,29 @@ and maintained by [Avunu LLC](https://avunu.net) and published for anyone to use
 extend Odoo's core Fleet app, as [OCA/fleet](https://github.com/OCA/fleet) does, and
 need no OCA modules.
 
-## Modules
+<!-- odoo-nix:begin addons -->
 
-| Module                                            | What it does                                                                                                                                                                                                                               | Licence           |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [`shop_vehicle_catalog`](shop_vehicle_catalog.md) | A US make and model catalogue for Fleet, covering light-duty autos and Class 6-8 trucks, with each model's production years and a Year/Make/Model picker on the vehicle form; reuses core Odoo's brands where they exist                   | AGPL-3.0-or-later |
-| [`shop_vehicle_vin`](shop_vehicle_vin.md)         | Decodes a VIN against the NHTSA vPIC API and fills in the vehicle's model, year, engine, drivetrain and body, from a button on the vehicle form or in bulk from the list; warns on a bad check digit and notes what changed in the chatter | AGPL-3.0-or-later |
+<!-- prettier-ignore-start -->
+
+## Addons
+
+### [Shop Vehicle Catalog](shop_vehicle_catalog.md)
+
+`shop_vehicle_catalog`
+
+A US vehicle make/model catalog for Odoo 18 Fleet, covering light-duty autos and Class
+6-8 commercial trucks, with a Year/Make/Model picker on the vehicle form.
+
+### [Shop Vehicle VIN Decode](shop_vehicle_vin.md)
+
+`shop_vehicle_vin`
+
+Fills a vehicle in from its VIN using the [NHTSA vPIC](https://vpic.nhtsa.dot.gov/api/)
+decoder — a free US government service that needs no credentials.
+
+<!-- prettier-ignore-end -->
+
+<!-- odoo-nix:end addons -->
 
 ## Branches
 
